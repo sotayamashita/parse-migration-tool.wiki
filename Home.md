@@ -15,9 +15,22 @@
     updatedAt: '2016-01-30T14:05:34.435Z' } ]
 ```
 
-## CSV
+## Usage
 
-```csv
-"deviceToken", "deviceType"
-'<device token>', 'ios'
+```
+$ parse client crdential.json
+
+  Usage: parse [options] [command]
+
+
+  Commands:
+
+    client <file>  Get device tokens
+
+  Options:
+
+    -h, --help     output usage information
+    -V, --version  output the version number
+    -f, --format   output specified file
+    -o, --out-file output file
 ```
