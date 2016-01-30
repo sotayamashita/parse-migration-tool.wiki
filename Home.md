@@ -14,3 +14,10 @@
     timeZone: 'Asia/Tokyo',
     updatedAt: '2016-01-30T14:05:34.435Z' } ]
 ```
+
+## CSV
+
+```csv
+"deviceToken", "deviceType"
+'<device token>', 'ios'
+```
