@@ -38,3 +38,4 @@ $ parse client crdential.json
 ## Capabilities
 
 * [x] Growth Push
+* [ ] OneSignal - https://documentation.onesignal.com/docs/players_csv_export
