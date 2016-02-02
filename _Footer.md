@@ -1,0 +1,1 @@
+<img src="https://github.com/sotayamashita/parse-migration-tool/blob/master/media/logo.png" width="150px">
