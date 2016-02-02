@@ -1,3 +1,5 @@
+https://github.com/relatedcode/ParseAlternatives
+
 ```js
 [ { appIdentifier: 'application bundleID',
     appName: 'ParseStarterProject',
