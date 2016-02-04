@@ -23,8 +23,17 @@
 
 ## Features
 
-| Features            | Parse                | Amazon SNS  |
-| ------------------- |:-------------------- | ----------- |
-| Subscriptions       | YES - channel        | YES - topic |
-| Advanced Targeting  | YES                  | NO          |
-| Custom Segments     | YES - Saved Audiences| NO          |
+| Features                | Parse                | Amazon SNS  |
+|:------------------------|:-------------------- |:----------- |
+| Subscriptions           | YES - channel        | YES - topic |
+| Advanced Targeting      | YES                  | NO          |
+| Custom Segments         | YES - Saved Audiences| NO          |
+| Scheduled Notifications | YES                  | NO          |
+| A/B Testing             | YES                  | NO          |
+| Push Localization       | YES                  | NO          |
+| Badge Increment         | YES - (ios only)     | NO          |
+| Expiration Date         | YES                  | YES         |
+| Background/Silent Push  | YES                  | YES         |
+| Sound                   | YES                  | YES         |
+| Token/Endpoint Event Triggers | YES            | YES         |
+| 100% Delivery Success/Failure Logging | NO     | YES
