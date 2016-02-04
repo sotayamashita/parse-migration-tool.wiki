@@ -23,17 +23,17 @@
 
 ## Features
 
-| Features                | Parse                | Amazon SNS  |
-|:------------------------|:-------------------- |:----------- |
-| Subscriptions           | YES - channel        | YES - topic |
-| Advanced Targeting      | YES                  | NO          |
-| Custom Segments         | YES - Saved Audiences| NO          |
-| Scheduled Notifications | YES                  | NO          |
-| A/B Testing             | YES                  | NO          |
-| Push Localization       | YES                  | NO          |
-| Badge Increment         | YES - (ios only)     | NO          |
-| Expiration Date         | YES                  | YES         |
-| Background/Silent Push  | YES                  | YES         |
-| Sound                   | YES                  | YES         |
-| Token/Endpoint Event Triggers | YES            | YES         |
-| 100% Delivery Success/Failure Logging | NO     | YES
+| Features                | Growth Push      | Parse                 | Amazon SNS  |
+|:------------------------|:-----------------| :-------------------- |:----------- |
+| Subscriptions           | YES              | YES - channel         | YES - topic |
+| Advanced Targeting      | YES              | YES                   | NO          |
+| Custom Segments         | YES              | YES - Saved Audiences | NO          |
+| Scheduled Notifications | YES              | YES - (andorid, windowns) | NO      |
+| A/B Testing             | YES              | YES                   | NO          |
+| Push Localization       | NO               | YES                   | NO          |
+| Badge Increment         | YES              | YES - (ios only)      | NO          |
+| Expiration Date         | YES              | YES                   | YES         |
+| Background/Silent Push  | NO               | YES                   | YES         |
+| Sound                   | YES              | YES                   | YES         |
+| Token/Endpoint Event Triggers | YES        | YES                   | YES         |
+| 100% Delivery Success/Failure Logging | NO | NO                    | YES         |
