@@ -24,7 +24,7 @@
 ## Features
 
 | Features            | Parse                | Amazon SNS  |
-| ------------------- | -------------------- | ----------- |
+| ------------------- |:-------------------- | ----------- |
 | Subscriptions       | YES - channel        | YES - topic |
 | Advanced Targeting  | YES                  | NO          |
 | Custom Segments     | YES - Saved Audiences| NO          |
