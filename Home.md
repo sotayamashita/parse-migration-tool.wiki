@@ -1,11 +1,9 @@
-https://github.com/relatedcode/ParseAlternatives
-
 ```js
 [ { appIdentifier: 'application bundleID',
     appName: 'ParseStarterProject',
     appVersion: '1.12.0',
     badge: 0,
-    channels: [ '' ],
+    channels: [ 'production' ],
     createdAt: '2016-01-30T14:05:34.435Z',
     deviceToken: '<device token>',
     deviceType: 'ios',
@@ -17,27 +15,8 @@ https://github.com/relatedcode/ParseAlternatives
     updatedAt: '2016-01-30T14:05:34.435Z' } ]
 ```
 
-## Usage
+**Channels**
 
-```
-$ parse client crdential.json
+> Channels are a flexible way to send push notifications to segments of your users. Channels don’t need to be explicitly created and apps can subscribe to a channel with just one line of code! - [Channels and Targeted Push Notifications](http://blog.parse.com/announcements/targeted-push-notifications/)
 
-  Usage: parse [options] [command]
-
-
-  Commands:
-
-    client <file>  Get device tokens
-
-  Options:
-
-    -h, --help     output usage information
-    -V, --version  output the version number
-    -f, --format   output specified file
-    -o, --out-file output file
-```
-
-## Capabilities
-
-* [x] Growth Push
-* [ ] OneSignal - https://documentation.onesignal.com/docs/players_csv_export
+**Channel is segment.**
