@@ -37,3 +37,5 @@
 | Sound                   | YES              | YES                   | YES         |
 | Token/Endpoint Event Triggers | YES        | YES                   | YES         |
 | 100% Delivery Success/Failure Logging | NO | NO                    | YES         |
+
+* [Migrating from Parse Push to Amazon SNS](http://mobile.awsblog.com/post/Tx3NE69QDHI7LJK/Migrating-from-Parse-Push-to-Amazon-SNS)
