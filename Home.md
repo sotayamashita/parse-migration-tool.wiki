@@ -3,7 +3,7 @@
     appName: 'ParseStarterProject',
     appVersion: '1.12.0',
     badge: 0,
-    channels: [ 'production' ],
+    channels: [ 'free' ],
     createdAt: '2016-01-30T14:05:34.435Z',
     deviceToken: '<device token>',
     deviceType: 'ios',
