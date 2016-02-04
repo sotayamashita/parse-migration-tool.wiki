@@ -19,4 +19,4 @@
 
 > Channels are a flexible way to send push notifications to segments of your users. Channels don’t need to be explicitly created and apps can subscribe to a channel with just one line of code! - [Channels and Targeted Push Notifications](http://blog.parse.com/announcements/targeted-push-notifications/)
 
-**Channel is segment.**
+↳ Channel is segment.
